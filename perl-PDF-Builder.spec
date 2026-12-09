@@ -14,8 +14,10 @@ BuildRequires:	perl-devel
 BuildRequires:	perl(Compress::Zlib)
 BuildRequires:	perl(ExtUtils::MakeMaker)
 BuildRequires:	perl(Font::TTF) >= 1.04
+BuildRequires:	perl(Math::Trig)
 BuildRequires:	perl(Test::Exception)
 BuildRequires:	perl(Test::Memory::Cycle)
+Requires:	perl(Math::Trig)
 
 %description
 PDF::Builder creates and edits PDF files. It continues the PDF::API2
