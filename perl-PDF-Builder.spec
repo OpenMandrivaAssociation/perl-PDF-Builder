@@ -1,4 +1,8 @@
 %define	modname	PDF-Builder
+# These modules are use'd only in the optional TIFF/PNG backends, after
+# the caller has already checked that they are installed. The pure-Perl
+# image paths do not need them, and the packages are not in cooker.
+%global __requires_exclude ^perl\\((Graphics::TIFF|Image::PNG::Const|Image::PNG::Libpng)\\)$
 
 Summary:	Create and modify PDF documents
 Name:		perl-PDF-Builder
